@@ -29,10 +29,11 @@ npm test
 
 ```bash
 # 1. Build the Docker image
-docker build -t ai-software-engineer-assignment-ts .
+docker build -t ai-software-engineer .
 
 # 2. Run the tests inside the container
-docker run --rm ai-software-engineer-assignment-ts
+docker run --rm ai-software-engineer
+
 ```
 
 The container installs dependencies from `package.json` and runs `npm test` by default.
