@@ -29,10 +29,10 @@ npm test
 
 ```bash
 # 1. Build the Docker image
-docker build -t eskalate-assignment .
+docker build -t ai-software-engineer-assignment-ts .
 
 # 2. Run the tests inside the container
-docker run --rm eskalate-assignment
+docker run --rm ai-software-engineer-assignment-ts
 ```
 
 The container installs dependencies from `package.json` and runs `npm test` by default.
